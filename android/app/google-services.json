@@ -1,0 +1,39 @@
+{
+    "project_info": {
+        "project_number": "1019605548303",
+        "project_id": "ajc1app",
+        "storage_bucket": "ajc1app.firebasestorage.app"
+    },
+    "client": [
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:1019605548303:android:373e8df3f726bd1b39d27a",
+                "android_client_info": {
+                    "package_name": "com.example.ajc_internship_app"
+                }
+            },
+            "oauth_client": [
+                {
+                    "client_id": "1019605548303-8k212jsmam4nppl20glkpjcn0sfil74n.apps.googleusercontent.com",
+                    "client_type": 3
+                }
+            ],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyDkIOpaq1Qe2DSZlZ4TZ0p9STUPjlOc1j4"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": [
+                        {
+                            "client_id": "1019605548303-8k212jsmam4nppl20glkpjcn0sfil74n.apps.googleusercontent.com",
+                            "client_type": 3
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "configuration_version": "1"
+}
